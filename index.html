@@ -1,4 +1,4 @@
-<!doctype html><html lang="en" dir="ltr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<!doctype html><html lang="fa" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Ahmadreza Beigzadeh — Forward Deployed Engineer</title><meta property="og:title" content="Ahmadreza Beigzadeh — Forward Deployed Engineer"><meta property="og:description" content="Deployed systems that move real operations."><meta property="og:image" content="https://beigzadeh.cv/share.jpg"><meta property="og:url" content="https://beigzadeh.cv/"><meta name="twitter:card" content="summary_large_image"><meta name="description" content="Forward Deployed Engineer building deployed systems, automation, data pipelines and commerce products.">
 <style>
 :root{--bg:#05070d;--panel:rgba(255,255,255,.045);--line:rgba(255,255,255,.11);--ink:#f4f7fb;--muted:#9aa7ba;--cyan:#22d3ee;--blue:#3b82f6;--lime:#a3e635;--ease:cubic-bezier(.23,1,.32,1)}
@@ -105,6 +105,11 @@ h1,h2,h3,.logo,.rank{font-family:"Space Grotesk",Inter,sans-serif}
 html[lang=fa] body{font-family:Vazirmatn,Tahoma,sans-serif}
 html[lang=fa] h1,html[lang=fa] h2,html[lang=fa] h3{font-family:Lalezar,Vazirmatn,sans-serif;font-weight:400;letter-spacing:0}
 html[lang=fa] h1{line-height:1.25}
+</style><style>
+body,p,span,div,a,button,input,textarea,summary{font-family:Vazirmatn,Tahoma,sans-serif!important}
+h1,h2,h3,.logo{font-family:Lalezar,Vazirmatn,sans-serif!important;font-weight:400!important}
+html[lang=en] body,html[lang=en] p,html[lang=en] span,html[lang=en] div,html[lang=en] a,html[lang=en] button{font-family:Inter,system-ui,sans-serif!important}
+html[lang=en] h1,html[lang=en] h2,html[lang=en] h3{font-family:"Space Grotesk",Inter,sans-serif!important;font-weight:700!important}
 </style></head><body><div class="orb a"></div><div class="orb b"></div><div id="cursor"></div><canvas id="net" aria-hidden="true"></canvas><div class="glow" aria-hidden="true"></div><div id="progress"></div>
 <header><div class="nav"><div class="brand">Beigzadeh<i>.cv</i></div><nav class="links"><a href="#projects"><span class="en">Projects</span><span class="fa">پروژه‌ها</span></a><a href="#approach"><span class="en">Approach</span><span class="fa">روش کار</span></a><a href="#contact"><span class="en">Contact</span><span class="fa">تماس</span></a></nav><button type="button" aria-label="Toggle theme" onclick="toggleTheme()">◐</button><button type="button" onclick="window.print()">Download CV</button><button type="button" aria-label="Switch language" onclick="toggleLang()">فارسی / English</button></div></header>
 <main><section class="hero"><div class="kicker"><span class="dot"></span> Forward Deployed Engineer</div>
@@ -182,7 +187,7 @@ const words=['Python','Data Pipelines','Telegram Bots','WordPress','WooCommerce'
 document.getElementById('track').innerHTML=[...words,...words].map(w=>`<span>${w} ✦</span>`).join('');
 function toggleLang(){const h=document.documentElement,fa=h.lang==='en';h.lang=fa?'fa':'en';h.dir=fa?'rtl':'ltr';localStorage.setItem('lang',h.lang)}
 function toggleTheme(){document.body.classList.toggle('light');localStorage.setItem('theme',document.body.classList.contains('light')?'light':'dark')}
-if(localStorage.getItem('theme')==='light')document.body.classList.add('light');if(localStorage.getItem('lang')==='fa'){document.documentElement.lang='fa';document.documentElement.dir='rtl'}
+if(localStorage.getItem('theme')==='light')document.body.classList.add('light');if(localStorage.getItem('lang')==='en'){document.documentElement.lang='en';document.documentElement.dir='ltr'}
 // reveal + counters
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
 document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
