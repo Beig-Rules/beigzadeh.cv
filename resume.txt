@@ -1,0 +1,94 @@
+AHMADREZA BEIGZADEH MOGHADDAM
+Forward Deployed Engineer
+Website: https://beigzadeh.cv/
+GitHub: https://github.com/Beig-Rules
+Telegram: https://t.me/beiig
+Instagram: https://www.instagram.com/beiig
+
+SUMMARY
+Forward Deployed Engineer who owns discovery, data, automation, product
+engineering and rollout end to end, measured in production. I skipped the
+fluff on purpose: no long introductions, no walls of certificates. What
+matters is output, and how fast it reaches real users.
+
+WHAT I CAN DEPLOY FOR YOU
+- Workflow automation: manual, error-prone operations turned into managed
+  pipelines with approval where judgement matters.
+- Data pipelines: messy multi-source data collected, cleaned,
+  quality-checked and published on schedule.
+- Bots and integrations: Telegram bots and tool integrations that meet
+  users where they already work.
+- Commerce products: WordPress and WooCommerce products packaged, priced
+  and launched for real markets.
+
+SELECTED DEPLOYMENTS (ordered by value and potential)
+1. WPLand - https://wpland.org/
+   A WordPress and WooCommerce product line: market research across 187
+   concepts, production specifications, plugin standards and launch
+   distribution for an English-language store.
+2. Market Price Intelligence Platform
+   Daily reference-price systems for cars, mobile devices, building
+   materials and dental services. Messy multi-source market data is
+   collected, cleaned, outlier-checked, averaged and published through
+   Telegram channels and bots.
+3. VIP Yadak - https://vipyadak.com/
+   A parts-discovery platform that finds the right component by vehicle,
+   year, engine and technical codes (SKU / OEM / MPN), with compatibility
+   checking instead of guesswork.
+4. LinkLaunch
+   A local-first directory-submission system that turns product launch
+   distribution into a managed pipeline: target matching, varied copy,
+   approval lanes, rate limits, retries and reporting.
+5. Golden RAD - https://goldenrad.ir/
+   A Persian RTL automotive storefront with clutch selection by vehicle
+   and engine, warranty and authenticity checks, dealer listings and
+   mechanic membership.
+6. Personal Markdown Library
+   A private, local-first knowledge base for large Markdown collections:
+   filesystem as source of truth, bilingual Persian/English search,
+   classification, health checks, backups and a Windows desktop release.
+7. Laylatii - https://laylatii.com/
+   An Arabic RTL health-content platform with evidence-based articles,
+   interactive calculators, quizzes and a Telegram magazine, built for
+   search discovery across Arabic-speaking markets.
+8. Architecture & Civil Engineering Tools
+   A suite of 131 practical calculators and engineering tools, each
+   delivered with its own source package, built from researched formulas,
+   standards and real professional workflows.
+9. Iran Market Data + fa-rtl-tools
+   Open, reusable building blocks for Persian-language software: daily
+   market-data JSON/CSV and a tested Persian/RTL utility library for
+   JavaScript and Python.
+
+EXPERIENCE TIMELINE
+2024 - Present  Nobitex
+  API development, database-security and user-privacy upgrades.
+2023 - 2024     OK-EX
+  Backend debugging and interface design.
+2022 - 2023     Sinokor
+  Interface design and API development.
+2021 - 2022     SAT Company
+  Live application integration with the company CRM.
+2019 - 2021     Mofid Securities
+  Specialised SEO around brokerage keywords and expert Google Ads
+  consulting.
+2018 - 2019     PGPIC (Persian Gulf Petrochemical)
+  Oil-industry ERP work with database-security and user-privacy upgrades.
+2016 - 2017     Ahdaf Investment Group
+  Specialised automation for the human-resources unit and an attendance
+  system.
+2014 - 2016     MAPNA Group
+  Development and optimisation of pre-designed backend automation, and ERP
+  for large construction and civil-engineering projects.
+2012 - 2014     PEIC (Petroleum Equipment Industries)
+  Design and implementation of ERP systems for oil-industry operations.
+
+HOW I DEPLOY
+01 Understand the workflow
+02 Prototype with real data
+03 Ship into the real workflow
+04 Measure, harden, hand over
+
+AVAILABILITY
+Currently accepting new deployment work. Based in Tehran (Asia/Tehran).
+Contact via Telegram: https://t.me/beiig
