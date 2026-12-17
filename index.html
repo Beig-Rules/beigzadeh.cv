@@ -1,4 +1,4 @@
-<!doctype html><html lang="fa" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<!doctype html><html lang="en" dir="ltr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Ahmadreza Beigzadeh — Forward Deployed Engineer</title><meta property="og:title" content="Ahmadreza Beigzadeh — Forward Deployed Engineer"><meta property="og:description" content="Deployed systems that move real operations."><meta property="og:image" content="https://beigzadeh.cv/share.jpg"><meta property="og:url" content="https://beigzadeh.cv/"><meta name="twitter:card" content="summary_large_image"><meta name="description" content="Forward Deployed Engineer building deployed systems, automation, data pipelines and commerce products.">
 <style>
 :root{--bg:#05070d;--panel:rgba(255,255,255,.045);--line:rgba(255,255,255,.11);--ink:#f4f7fb;--muted:#9aa7ba;--cyan:#22d3ee;--blue:#3b82f6;--lime:#a3e635;--ease:cubic-bezier(.23,1,.32,1)}
@@ -191,7 +191,7 @@ const words=['Python','Data Pipelines','Telegram Bots','WordPress','WooCommerce'
 document.getElementById('track').innerHTML=[...words,...words].map(w=>`<span>${w} ✦</span>`).join('');
 function toggleLang(){const h=document.documentElement,fa=h.lang==='en';h.lang=fa?'fa':'en';h.dir=fa?'rtl':'ltr';localStorage.setItem('lang',h.lang)}
 function toggleTheme(){document.body.classList.toggle('light');localStorage.setItem('theme',document.body.classList.contains('light')?'light':'dark')}
-if(localStorage.getItem('theme')==='light')document.body.classList.add('light');const qp=new URLSearchParams(location.search).get('lang');if(qp==='en'||(!qp&&localStorage.getItem('lang')==='en')){document.documentElement.lang='en';document.documentElement.dir='ltr'}
+if(localStorage.getItem('theme')==='light')document.body.classList.add('light');const qp=new URLSearchParams(location.search).get('lang');const stored=localStorage.getItem('lang');if(qp==='fa'||(!qp&&stored==='fa')){document.documentElement.lang='fa';document.documentElement.dir='rtl'}
 // reveal + counters
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
 document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
