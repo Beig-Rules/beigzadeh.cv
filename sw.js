@@ -1,6 +1,6 @@
 // Beigzadeh.cv offline cache — cache-first for same-origin GETs, network refresh in background.
-const CACHE = "beigzadeh-cv-v3";
-const CORE = ["/", "/resume.txt", "/share.jpg"];
+const CACHE = "beigzadeh-cv-v4";
+const CORE = ["/", "/resume.txt", "/share.jpg", "/Ahmadreza-Beigzadeh-Resume.pdf"];
 self.addEventListener("install", (e) => {
   e.waitUntil(caches.open(CACHE).then((c) => c.addAll(CORE)).then(() => self.skipWaiting()));
 });
