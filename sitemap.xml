@@ -1,1 +1,6 @@
-<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"><url><loc>https://beigzadeh.cv/</loc></url></urlset>
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+<url><loc>https://beigzadeh.cv/</loc><xhtml:link rel="alternate" hreflang="en" href="https://beigzadeh.cv/"/><xhtml:link rel="alternate" hreflang="fa" href="https://beigzadeh.cv/?lang=fa"/></url>
+<url><loc>https://beigzadeh.cv/?lang=fa</loc><xhtml:link rel="alternate" hreflang="fa" href="https://beigzadeh.cv/?lang=fa"/><xhtml:link rel="alternate" hreflang="en" href="https://beigzadeh.cv/"/></url>
+<url><loc>https://beigzadeh.cv/card.html</loc></url>
+</urlset>
