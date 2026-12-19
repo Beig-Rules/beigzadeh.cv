@@ -282,6 +282,6 @@ document.getElementById('dPlan').innerHTML=
 '<p style="opacity:.8;font-size:14px"><span class="en">Estimate from a live demo, not a quote — the real number comes after I see your workflow.</span><span class="fa">این برآوردِ نمایشی است، نه قیمت قطعی؛ عدد واقعی پس از بررسی گردش‌کار شما مشخص می‌شود.</span></p>';
 }
 render();
-if('serviceWorker' in navigator && location.protocol.indexOf('http')===0){navigator.serviceWorker.register('sw.js').catch(function(){});}
+if('serviceWorker' in navigator){navigator.serviceWorker.getRegistrations().then(function(rs){rs.forEach(function(r){r.unregister()})});if(window.caches)caches.keys().then(function(ks){ks.forEach(function(k){caches.delete(k)})});}
 })();
 </script><script>function toggleFx(){var on=document.body.classList.toggle('present');var b=document.getElementById('fxBtn');b.querySelector('.fx-high').style.display=on?'none':'';b.querySelector('.fx-low').style.display=on?'':'none';b.title=on?'Effects: low quality':'Effects: high quality';b.setAttribute('aria-pressed',on);}</script></body></html>
