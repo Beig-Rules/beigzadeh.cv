@@ -205,6 +205,44 @@ a+.live,a+.badge{margin-inline-start:8px}
 .case-card h3{font-size:1.25rem;margin:0 0 12px}
 .case-card p{line-height:1.75;margin:0;color:rgba(232,242,251,.88)}
 .case-card b{color:#38bdf8}
+</style><style id="audit-fix-v42">
+/* 1 marquee RTL */
+.marquee{direction:ltr}
+.logo-track{direction:ltr}
+/* 2 LIVE spacing */
+.live{margin-inline:10px!important;unicode-bidi:isolate}
+a+.live{margin-inline-start:10px!important}
+/* 3 visual panels not clipped */
+.card{overflow:hidden}
+.card .visual,.card .thumb,.card .art,.card .cover,.card figure{overflow:hidden;max-width:100%}
+.card img{max-width:100%}
+/* 4 badges no overlap */
+.rank{position:absolute;top:14px;inset-inline-end:14px;z-index:5;max-width:45%;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.metrics{position:relative;z-index:1}
+.metric b{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+/* 5 terminal LTR always */
+.terminal{direction:ltr;text-align:left;unicode-bidi:isolate}
+/* 6 demo chips single frame uniform */
+.demo .chip{border:1px solid rgba(255,255,255,.22)!important;box-shadow:none!important;min-height:42px;display:inline-flex;align-items:center}
+.demo .chip.on{border:1px solid transparent!important}
+/* 7 RTL pipeline/slider/list */
+.demo .pipeline,.demo .steps{direction:ltr}
+.demo input[type=range]{direction:ltr}
+html[lang=fa] .demo ol{list-style-position:inside;padding-inline-start:0}
+html[lang=fa] .demo ol li::marker{unicode-bidi:isolate}
+/* 8 ATS line */
+.ats{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.ats a{white-space:nowrap}
+/* polish */
+header .nav{background:rgba(5,10,20,.88)!important;backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
+.availbar{max-width:900px;text-wrap:balance}
+.skill-card,.case-card{display:flex;flex-direction:column}
+.contact-form{max-width:760px;margin-inline:auto;text-align:start}
+.btn{color:#fff}
+#fab{position:fixed;bottom:22px;inset-inline-end:22px;z-index:60;background:linear-gradient(135deg,#22d3ee,#3b82f6);color:#04121f;font-weight:800;padding:13px 20px;border-radius:999px;text-decoration:none;box-shadow:0 12px 32px rgba(0,0,0,.4)}
+footer.site-footer{margin-top:80px;padding:28px 20px 40px;border-top:1px solid rgba(148,184,220,.2);text-align:center;color:rgba(232,242,251,.75);font-size:14px}
+footer.site-footer a{color:#38bdf8;text-decoration:none;margin:0 8px}
+body{padding-bottom:0!important}
 </style></head><body><div class="orb a"></div><div class="orb b"></div><div id="cursor"></div><canvas id="net" aria-hidden="true"></canvas><div class="glow" aria-hidden="true"></div><div id="progress"></div>
 <header><div class="nav"><div class="brand">Beigzadeh<i>.cv</i></div><a class="home-logo" href="#" aria-label="Home" title="Beigzadeh.cv"><img loading="lazy" src="logo.png" alt="Beigzadeh logo" width="27" height="36"></a><nav class="links"><a href="#projects"><span class="en">Projects</span><span class="fa">پروژه‌ها</span></a><a href="#approach"><span class="en">Approach</span><span class="fa">روش کار</span></a><a href="#contact"><span class="en">Contact</span><span class="fa">تماس</span></a></nav><button type="button" aria-label="Toggle theme" title="Theme" onclick="toggleTheme()"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor" stroke="none"/></svg></button><a href="Ahmadreza-Beigzadeh-Resume.pdf" download style="text-decoration:none"><button type="button">Download CV</button></a><button type="button" onclick="shareSite()"><span class="en">Share</span><span class="fa">اشتراک‌گذاری</span></button><button type="button" id="fxBtn" onclick="toggleFx()" aria-label="Toggle background effects" title="Effects: high quality"><svg class="fx-high" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9L12 3z"/><path d="M19 15l.8 2.2L22 18l-2.2.8L19 21l-.8-2.2L16 18l2.2-.8L19 15z"/></svg><svg class="fx-low" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" style="display:none"><path d="M4 14a8 8 0 1 1 16 0"/><path d="M12 14l-4-4"/><path d="M2 18h20"/></svg></button><button type="button" aria-label="Switch language" onclick="toggleLang()">فارسی / English</button></div></header>
 <main><section class="hero"><figure class="portrait"><div class="p-head"><img loading="lazy" class="p-logo" src="logo.png" alt=""><span>beigzadeh.cv</span><i class="p-dot"></i></div><img class="p-img" src="portrait.jpg" alt="Ahmadreza Beigzadeh Moghaddam" width="720" height="864" fetchpriority="high"><figcaption><b><span class="en">Ahmadreza Beigzadeh Moghaddam</span><span class="fa">احمدرضا بیگزاده مقدم</span></b><small>Forward Deployed Engineer · Tehran</small><a href="mailto:contact@beigzadeh.cv">contact@beigzadeh.cv</a></figcaption></figure><div class="kicker"><span class="dot"></span> Forward Deployed Engineer</div>
@@ -370,4 +408,4 @@ document.getElementById('dPlan').innerHTML=
 render();
 if('serviceWorker' in navigator){navigator.serviceWorker.getRegistrations().then(function(rs){rs.forEach(function(r){r.unregister()})});if(window.caches)caches.keys().then(function(ks){ks.forEach(function(k){caches.delete(k)})});}
 })();
-</script><script>function toggleFx(){var on=document.body.classList.toggle('present');var b=document.getElementById('fxBtn');b.querySelector('.fx-high').style.display=on?'none':'';b.querySelector('.fx-low').style.display=on?'':'none';b.title=on?'Effects: low quality':'Effects: high quality';b.setAttribute('aria-pressed',on);}document.getElementById('contactForm').addEventListener('submit',e=>{e.preventDefault();const f=new FormData(e.target);const fa=document.documentElement.lang==='fa';const subject=encodeURIComponent((fa?'درخواست همکاری — ':'Collaboration request — ')+f.get('name'));const body=encodeURIComponent(f.get('msg')+'\n\n— '+f.get('name'));location.href='mailto:contact@beigzadeh.cv?subject='+subject+'&body='+body});</script></body></html>
+</script><script>function toggleFx(){var on=document.body.classList.toggle('present');var b=document.getElementById('fxBtn');b.querySelector('.fx-high').style.display=on?'none':'';b.querySelector('.fx-low').style.display=on?'':'none';b.title=on?'Effects: low quality':'Effects: high quality';b.setAttribute('aria-pressed',on);}document.getElementById('contactForm').addEventListener('submit',e=>{e.preventDefault();const f=new FormData(e.target);const fa=document.documentElement.lang==='fa';const subject=encodeURIComponent((fa?'درخواست همکاری — ':'Collaboration request — ')+f.get('name'));const body=encodeURIComponent(f.get('msg')+'\n\n— '+f.get('name'));location.href='mailto:contact@beigzadeh.cv?subject='+subject+'&body='+body});</script><footer class="site-footer"><div>© 2026 Ahmadreza Beigzadeh Moghaddam · احمدرضا بیگزاده مقدم</div><div style="margin-top:8px"><a href="https://beigzadeh.cv/">beigzadeh.cv</a><a href="https://www.linkedin.com/in/ahmadreza-beigzadeh-moghaddam-114576457/">LinkedIn</a><a href="https://github.com/Beig-Rules">GitHub</a><a href="mailto:contact@beigzadeh.cv">contact@beigzadeh.cv</a></div></footer></body></html>
