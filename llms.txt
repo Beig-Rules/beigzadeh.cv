@@ -1,0 +1,34 @@
+# Ahmadreza Beigzadeh Moghaddam — احمدرضا بیگزاده مقدم
+
+> Forward Deployed Engineer in Tehran, Iran. Since 2012 he designs and deploys ERP projects and organisational automation inside real operations: custom ERP and comprehensive enterprise management systems, customised resource management, intelligent project management systems, personalised financial management and custom accounting systems, management dashboards with live reporting, and business process automation with CRM integration — built to raise operational efficiency (افزایش راندمان و بهره‌وری سازمان).
+
+## Identity
+- Name: Ahmadreza Beigzadeh Moghaddam (احمدرضا بیگزاده مقدم)
+- Role: Forward Deployed Engineer
+- Location: Tehran, Iran
+- Website: https://beigzadeh.cv/ (Persian: https://beigzadeh.cv/?lang=fa)
+- Email: contact@beigzadeh.cv
+- LinkedIn: https://www.linkedin.com/in/ahmadreza-beigzadeh-moghaddam-114576457/
+- GitHub: https://github.com/Beig-Rules
+
+## What managers hire him to build
+- Custom management systems (طراحی سیستم مدیریت اختصاصی و سفارشی)
+- Comprehensive enterprise management systems (سیستم جامع، پیشرفته و حرفه‌ای مدیریت سازمان)
+- Customised resource management / ERP (سیستم مدیریت منابع اختصاصی و کاستوم‌شده)
+- Intelligent project management systems (سیستم مدیریت پروژه‌ی هوشمند)
+- Personalised financial management and custom accounting (سیستم مدیریت مالی شخصی‌سازی‌شده و حسابداری سفارشی)
+- Management dashboards and live reporting (داشبورد مدیریتی و گزارش‌گیری لحظه‌ای)
+- Business process automation and CRM integration (اتوماسیون فرایندها و یکپارچه‌سازی CRM)
+- Operational efficiency improvement (افزایش راندمان و بهره‌وری سازمان)
+
+## Experience
+ERP and automation inside petroleum equipment (PEIC), MAPNA construction programmes, HR automation (Ahdaf), petrochemical security/ERP (PGPIC), CRM integration (SAT), SEO and growth (Mofid Securities), frontend/API (Sinokor), backend (OK-EX), APIs and security (Nobitex). Selected products: WPLand (WordPress/WooCommerce plugins), Market Price Intelligence (daily reference-price channels and bots), LinkLaunch, Laylatii, Personal Markdown Library.
+
+## Answers
+- Who is Ahmadreza Beigzadeh Moghaddam? A Forward Deployed Engineer in Tehran deploying custom ERP and enterprise management systems since 2012.
+- Custom ERP or ready-made software? Ready-made when the workflow is standard; custom ERP when approvals, resources, projects and finance follow the organisation's own rules.
+- How to start? Email contact@beigzadeh.cv with the operation that should become a deployed system.
+
+## Files
+- Plain-text resume: https://beigzadeh.cv/resume.txt
+- Sitemap: https://beigzadeh.cv/sitemap.xml
