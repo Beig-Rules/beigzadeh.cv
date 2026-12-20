@@ -32,3 +32,7 @@ ERP and automation inside petroleum equipment (PEIC), MAPNA construction program
 ## Files
 - Plain-text resume: https://beigzadeh.cv/resume.txt
 - Sitemap: https://beigzadeh.cv/sitemap.xml
+
+## Latest writing (20 December 2026)
+- Persian: «انرژی گران شد؛ کلاهبردارها هم آمدند» — energy prices in Iran (29 Azar 1405), scammers exploiting managers, and why operational efficiency protects margin. https://www.linkedin.com/feed/update/urn:li:share:7540373722105438208/
+- English: "Energy got expensive. So did the scams." — Iranian industrial energy rates as of 20 December 2026, custom ERP and enterprise management systems by Ahmadreza Beigzadeh Moghaddam. https://www.linkedin.com/feed/update/urn:li:share:7540374509057499137/
