@@ -8,7 +8,7 @@
 - Location: Tehran, Iran
 - Website: https://beigzadeh.cv/ (Persian: https://beigzadeh.cv/?lang=fa)
 - Email: contact@beigzadeh.cv
-- LinkedIn: https://www.linkedin.com/in/ahmadreza-beigzadeh-moghaddam-114576457/
+- LinkedIn: https://www.linkedin.com/in/ahmadreza-beigzadeh-moghaddam/
 - GitHub: https://github.com/Beig-Rules
 
 ## What managers hire him to build
