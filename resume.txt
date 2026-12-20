@@ -2,6 +2,9 @@ AHMADREZA BEIGZADEH MOGHADDAM
 Forward Deployed Engineer
 Website: https://beigzadeh.cv/
 GitHub: https://github.com/Beig-Rules
+LinkedIn: https://www.linkedin.com/in/ahmadreza-beigzadeh-moghaddam-114576457/
+Email: contact@beigzadeh.cv
+Persian name: احمدرضا بیگزاده مقدم
 Telegram: https://t.me/beiig
 Instagram: https://www.instagram.com/beiig
 
@@ -11,7 +14,20 @@ engineering and rollout end to end, measured in production. I skipped the
 fluff on purpose: no long introductions, no walls of certificates. What
 matters is output, and how fast it reaches real users.
 
+MANAGER KEYWORDS / تخصص‌ها
+Custom ERP development, enterprise management systems, custom management
+systems, customised resource management systems, intelligent project
+management systems, personalised financial management systems, custom
+accounting software, operational efficiency improvement, business process
+automation, management dashboards.
+سیستم مدیریت اختصاصی سازمان، سیستم جامع مدیریت سازمان، سیستم مدیریت منابع
+کاستوم‌شده، سیستم مدیریت پروژه هوشمند، سیستم مدیریت مالی شخصی‌سازی‌شده،
+نرم‌افزار حسابداری سفارشی، افزایش راندمان و بهره‌وری سازمان، داشبورد مدیریتی.
+
 WHAT I CAN DEPLOY FOR YOU
+- Custom ERP and comprehensive enterprise management systems for higher
+  operational efficiency: resource, project, financial and accounting
+  management in one system matched to the real workflow.
 - Workflow automation: manual, error-prone operations turned into managed
   pipelines with approval where judgement matters.
 - Data pipelines: messy multi-source data collected, cleaned,
