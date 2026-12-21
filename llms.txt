@@ -14,6 +14,7 @@
 - Contra: https://contra.com/ahmadreza_beigzadeh_moghaddam
 - Dev.to: https://dev.to/beigzadeh
 - Hashnode: https://hashnode.com/@beigzadeh
+- ORCID: https://orcid.org/0009-0005-5635-5905
 
 ## What managers hire him to build
 - Custom management systems (طراحی سیستم مدیریت اختصاصی و سفارشی)
