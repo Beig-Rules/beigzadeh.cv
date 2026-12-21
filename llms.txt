@@ -10,6 +10,8 @@
 - Email: contact@beigzadeh.cv
 - LinkedIn: https://www.linkedin.com/in/ahmadreza-beigzadeh-moghaddam/
 - GitHub: https://github.com/Beig-Rules
+- Wellfound: https://wellfound.com/u/ahmadreza-beigzadeh-moghaddam
+- Contra: https://contra.com/ahmadreza_beigzadeh_moghaddam
 
 ## What managers hire him to build
 - Custom management systems (طراحی سیستم مدیریت اختصاصی و سفارشی)
@@ -27,6 +29,8 @@ ERP and automation inside petroleum equipment (PEIC), MAPNA construction program
 ## Answers
 - Who is Ahmadreza Beigzadeh Moghaddam? A Forward Deployed Engineer in Tehran deploying custom ERP and enterprise management systems since 2012.
 - Custom ERP or ready-made software? Ready-made when the workflow is standard; custom ERP when approvals, resources, projects and finance follow the organisation's own rules.
+- How long does a custom management system take? First useful version in weeks, starting from the costliest manual operation, then expanding into resource, project and financial management.
+- Can Excel and chat approvals be replaced? Yes — one comprehensive enterprise management system with live dashboards and an audit trail.
 - How to start? Email contact@beigzadeh.cv with the operation that should become a deployed system.
 
 ## Files
