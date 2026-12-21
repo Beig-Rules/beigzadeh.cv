@@ -31,4 +31,16 @@ Allow: /
 User-agent: Applebot-Extended
 Allow: /
 
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: DuckDuckBot
+Allow: /
+
+User-agent: YandexBot
+Allow: /
+
 Sitemap: https://beigzadeh.cv/sitemap.xml
